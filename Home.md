@@ -10,3 +10,11 @@
 - [ ] 2,5mm x 80cm (is US1,5 x 32inch)
 - [ ] 2,25mm x 20cm (is US1 x 9inch)
 
+# Rituals
+- [ ] https://www.rituals.com/nl-nl/fortune-oil-106874.html
+- [ ] https://www.rituals.com/nl-nl/ayurveda-scrub-9870.html
+- [ ] https://www.rituals.com/nl-nl/himalaya-scrub-9869.html
+- [ ] https://www.rituals.com/nl-nl/samurai-yuzu-shower-3964.html
+- [ ] https://www.rituals.com/nl-nl/good-luck-scrub-9957.html
+- [ ] https://www.rituals.com/nl-nl/fortune-scrub-3381.html
+- [ ] https://www.rituals.com/nl-nl/yogi-flow-9866.html
